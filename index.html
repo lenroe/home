@@ -50,6 +50,7 @@
         "https://www.linkedin.com/in/lennart-r%C3%B6stel-795727281"
       ]
     },
+    {"@type": "ScholarlyArticle", "headline": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses", "author": [{"@id": "https://lenroe.com/#person"}, {"@type": "Person", "name": "Johannes Pitz"}, {"@type": "Person", "name": "Leon Sievers"}, {"@type": "Person", "name": "Berthold Bäuml"}], "datePublished": "2026"},
     {"@type": "ScholarlyArticle", "headline": "GPU-Accelerated Hydroelastic Contact via Signed Distance Fields", "author": [{"@id": "https://lenroe.com/#person"}, {"@type": "Person", "name": "Yang Liu"}, {"@type": "Person", "name": "Jessica Yin"}, {"@type": "Person", "name": "Miguel Angel Zamora Mora"}, {"@type": "Person", "name": "Miles Macklin"}, {"@type": "Person", "name": "Philipp Reist"}, {"@type": "Person", "name": "Tobias Widmer"}], "datePublished": "2026", "publisher": "ICRA 2026 Workshop on Generalizable Contact-Rich Robotics (CR2)", "url": "https://openreview.net/forum?id=ogndqznZyY"},
     {"@type": "ScholarlyArticle", "headline": "Denoising Particle Filters: Learning State Estimation with Single-Step Objectives", "author": {"@id": "https://lenroe.com/#person"}, "datePublished": "2026", "publisher": "ICRA 2026", "url": "https://arxiv.org/abs/2602.19651"},
     {"@type": "ScholarlyArticle", "headline": "Composing Dextrous Grasping and In-Hand Manipulation via Scoring with a Reinforcement Learning Critic", "author": {"@id": "https://lenroe.com/#person"}, "datePublished": "2025", "publisher": "ICRA 2025", "url": "https://arxiv.org/abs/2505.13253"},
@@ -164,6 +165,16 @@
 <h2 id="papers">Papers</h2>
 
 <article class="item">
+  <div class="thumb"><video src="assets/belief-in-hand.mp4" poster="assets/belief-in-hand_poster.jpg" autoplay muted loop playsinline aria-label="Robot hand reorienting a robot arm part (SO-101) by touch, next to the estimated pose belief collapsing onto the true pose"></video></div>
+  <div>
+    <h3>Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses</h3>
+    <p class="meta"><b>Lennart Röstel</b>, Johannes Pitz, Leon Sievers, Berthold Bäuml. 2026</p>
+    <p>High-performance reorientation of objects by touch without knowing their initial pose. The policy learns to seek out contacts that reveal the object's state. Based on scalable reinforcement learning and state estimation via denoising particle filters.</p>
+    <p class="note">coming soon</p>
+  </div>
+</article>
+
+<article class="item">
   <div class="thumb"><video src="assets/hydroelastic.mp4" poster="assets/hydroelastic_poster.jpg" autoplay muted loop playsinline aria-label="Hydroelastic contact between a sphere and a box computed from signed distance fields"></video></div>
   <div>
     <h3>GPU-Accelerated Hydroelastic Contact via Signed Distance Fields</h3>
@@ -179,7 +190,7 @@
     <h3>Denoising Particle Filters: Learning State Estimation with Single-Step Objectives</h3>
     <p class="meta"><b>Lennart Röstel</b>, Berthold Bäuml. ICRA 2026</p>
     <p>Learns the measurement model of a particle filter with denoising score matching on single transitions. Priors and extra sensors can be added without retraining.</p>
-    <p class="l"><a href="https://arxiv.org/abs/2602.19651">arxiv</a></p>
+    <p class="l"><a href="https://aidx-lab.org/DnPF/">project</a><a href="https://arxiv.org/abs/2602.19651">arxiv</a></p>
   </div>
 </article>
 
